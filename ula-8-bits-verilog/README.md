@@ -11,7 +11,7 @@ Projeto acadêmico de uma Unidade Lógica Aritmética (ULA) com operandos de 8 b
 ## Organização
 
 - `codigo/`: módulos Verilog e bancada de testes.
-- `resultados/`: arquivo VCD e imagens das formas de onda.
+- `resultados/`: pasta destinada às imagens das formas de onda e ao arquivo VCD.
 
 ## Arquivos Verilog
 
