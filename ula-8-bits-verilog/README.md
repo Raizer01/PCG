@@ -39,7 +39,7 @@ gtkwave tb_ULA.vcd
 
 ## Resultados
 
-A pasta `resultados/` reúne o VCD fornecido e as capturas das simulações do somador/subtrator, multiplicador, divisor e comparador.
+A pasta `resultados/` é destinada ao arquivo VCD e às capturas das simulações do somador/subtrator, multiplicador, divisor e comparador. Esses arquivos podem ser adicionados pelo upload de arquivos do GitHub.
 
 ## Observação
 
