@@ -40,7 +40,3 @@ gtkwave tb_ULA.vcd
 ## Resultados
 
 A pasta `resultados/` é destinada ao arquivo VCD e às capturas das simulações do somador/subtrator, multiplicador, divisor e comparador. Esses arquivos podem ser adicionados pelo upload de arquivos do GitHub.
-
-## Observação
-
-Os arquivos Verilog foram mantidos sem alterações em relação aos arquivos fornecidos. A bancada registra os estímulos presentes no arquivo; a relação de operações previstas no projeto não significa, por si só, que todas já tenham sido exercitadas pelo testbench.
